@@ -1,6 +1,6 @@
-#Welcome! This is a test wiki for the Peña Madridista Atlanta 2022 - 2023 Membership Form. Bienvenidos! Este es un formulario provisional para la membresia de la Peña Madridista Atlanta para 2022-2023! 
+# Welcome! This is a test wiki for the Peña Madridista Atlanta 2022 - 2023 Membership Form. Bienvenidos! Este es un formulario provisional para la membresia de la Peña Madridista Atlanta para 2022-2023! 
 
-##Please test the link below. Porfavor intente acceder al siguiente link. 
+## Please test the link below. Porfavor intente acceder al siguiente link. 
 
 [Madridistas Atlanta Test Form](https://forms.gle/NAd7xESuaF9dGKMm6)
 
