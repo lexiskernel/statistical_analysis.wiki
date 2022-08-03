@@ -4,7 +4,7 @@
 
 ### Please test the link below Porfavor intente acceder al siguiente link. 
 
-[Madridistas Atlanta Test Form](https://docs.google.com/forms/d/e/1FAIpQLSeNVQXM5rsRU_OiZR9Gd0AuBbgadZnZmHxOcVaGDCoGgarl0g/viewform?usp=sf_link)
+[Madridistas Atlanta Test Form](https://tinyurl.com/fvfwb3ep)
 
 If link above doesn't work, please try: [Madridista Membership](https://rb.gy/0wp5ql)
 
