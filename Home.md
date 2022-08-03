@@ -1,5 +1,6 @@
 Welcome to the statistical_analysis wiki!
 
+[CR7](https://public.tableau.com/app/profile/vedika.bandhi/viz/CristianoRonaldos450GoalsforRealMadrid/FINAL)
 
 [Madridistas Atlanta Test Form](https://forms.gle/NAd7xESuaF9dGKMm6)
 
