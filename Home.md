@@ -10,7 +10,7 @@ If link above doesn't work, please try: [Madridista Membership](https://rb.gy/0w
 
 ### When done with the form, please access our website for membership payment. Al completar el formulario, porfavor accede a nuestra pagina web para completar tu pago. 
 
-[Pago $$$](https://madridistasatlanta.com/memberships)
+[Pago $$$ - Tarjeta de Credito/Venmo/Paypal](https://madridistasatlanta.com/memberships)
 
 ## Below, please enjoy some CR7 and Vinicius Jr stats. 
 
