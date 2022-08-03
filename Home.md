@@ -6,7 +6,7 @@
 
 [Madridistas Atlanta Test Form](https://tinyurl.com/fvfwb3ep)
 
-If link above doesn't work, please try: [Madridista Membership](https://docs.google.com/forms/d/12Cfa9rUc8vAVU3Vwew2CQilB-S_8SBmwiuFd7S3q--0/edit)
+If link above doesn't work, please try: [Madridista Membership](https://docs.google.com/forms/d/e/1FAIpQLSeNVQXM5rsRU_OiZR9Gd0AuBbgadZnZmHxOcVaGDCoGgarl0g/viewform?usp=sf_link)
 
 ### When done with the form, please access our website for membership payment. Al completar el formulario, porfavor accede a nuestra pagina web para completar tu pago. 
 
