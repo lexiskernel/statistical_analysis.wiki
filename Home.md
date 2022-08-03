@@ -14,7 +14,9 @@ If link above doesn't work, please try: [Madridista Membership](https://docs.goo
 
 ## Below, please enjoy some CR7 and Vinicius Jr stats. 
 
-## Porfavor disfruta de algunas estadísticas de CR7 y Vinicius JR. 
+## Porfavor disfruta de algunas estadísticas de CR7 y Vinicius JR.
+
+## [CR7](https://public.tableau.com/views/CristianoRonaldos450GoalsforRealMadrid/FINAL?:language=en-US&:display_count=n&:origin=viz_share_link) 
 
 <div class='tableauPlaceholder' id='viz1659502368809' style='position: relative'><noscript><a href='#'><img alt='FINAL ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Cr&#47;CristianoRonaldos450GoalsforRealMadrid&#47;FINAL&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='CristianoRonaldos450GoalsforRealMadrid&#47;FINAL' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Cr&#47;CristianoRonaldos450GoalsforRealMadrid&#47;FINAL&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div> 
 
