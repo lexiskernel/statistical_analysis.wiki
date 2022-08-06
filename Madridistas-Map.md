@@ -1,1 +1,1 @@
-![Map](file:///home/chronos/u-9ced85e0faa12b435b2e1abd2eb62fc491290ffd/MyFiles/Downloads/locations_ATLmsa_base.html)
+https://drive.google.com/file/d/1RvGiVmAevcNZsGJnZkhUdP8kFRFphGB9/view?usp=sharing
